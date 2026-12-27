@@ -6,6 +6,14 @@ O mapa da aproximação de Faro no radar de solo.
 
 ![LPFR APP Window](images/lpfr-app-window.png)
 
+## Instalar e usar, em resumo
+
+1. Descarrega [`LPFR-APP-Window-Setup.exe`](download/LPFR-APP-Window-Setup.exe?raw=true), fecha o EuroScope e abre o instalador. Escolhe a pasta **Plugins** do pacote da tua vACC.
+2. Abre o EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **LPFR-APP-Window.dll**. Na mesma janela, passa os teus ecrãs para a lista **Allowed to draw on types**.
+3. A janela aparece no radar. Escreve `.LFRAPP` e carrega em <kbd>Enter</kbd> para a fechar ou voltar a abrir.
+
+## Introdução
+
 ### O que é
 
 A **janela APP** mostra, dentro do radar de solo, os aviões à volta de Faro.

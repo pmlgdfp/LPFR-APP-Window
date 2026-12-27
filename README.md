@@ -6,6 +6,14 @@ The Faro approach map on the ground radar.
 
 ![LPFR APP Window](images/lpfr-app-window.png)
 
+## Install and use, in short
+
+1. Download [`LPFR-APP-Window-Setup.exe`](download/LPFR-APP-Window-Setup.exe?raw=true), close EuroScope and open the installer. Choose the **Plugins** folder of the package of your vACC.
+2. Open EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **LPFR-APP-Window.dll**. In the same window, move your displays to the list **Allowed to draw on types**.
+3. The window appears on the radar. Type `.LFRAPP` and press <kbd>Enter</kbd> to close it or open it again.
+
+## Introduction
+
 ### What it is
 
 The **APP window** shows, inside the ground radar, the aircraft around Faro.
