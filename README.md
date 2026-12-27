@@ -1,0 +1,133 @@
+# LPFR APP Window
+
+The Faro approach map on the ground radar.
+
+**English** · [Português](README.pt.md) · [Download](download) · [Manual in PDF](manual/LPFR-APP-Window-Manual-EN.pdf)
+
+![LPFR APP Window](images/lpfr-app-window.png)
+
+### What it is
+
+The **APP window** shows, inside the ground radar, the aircraft around Faro.
+
+### What it is for
+
+- See who is on final without changing the screen.
+- Assume, transfer or assign the stand from there.
+
+### What you need
+
+- EuroScope 3.2 (Windows) with the package of your vACC working.
+
+## Installation
+
+### What there is to download
+
+Everything is on the project page, in the folder [`download`](download). Choose **one** of these files:
+
+| File | What it is for |
+|---|---|
+| [`LPFR-APP-Window-Setup.exe`](download/LPFR-APP-Window-Setup.exe?raw=true) | Installer. This is the easiest way. |
+| [`LPFR-APP-Window.zip`](download/LPFR-APP-Window.zip?raw=true) | The plug-in, this manual and the licences, to copy by hand. |
+| [`LPFR-APP-Window.dll`](download/LPFR-APP-Window.dll?raw=true) | Only the plug-in. |
+
+### With the installer
+
+1. Close EuroScope.
+2. Open **LPFR-APP-Window-Setup.exe**. If Windows says “Windows protected your PC”, click **More info** and then **Run anyway**: the program does not have a paid signature.
+3. Choose the **Plugins** folder of the package of your vACC, inside the EuroScope folder (for example, `EuroScope\LPPC\Plugins`).
+4. Press **Install** and wait until it ends.
+
+### By hand
+
+1. Close EuroScope.
+2. Copy **LPFR-APP-Window.dll** to the **Plugins** folder of the package of your vACC. Do not rename the file: the name tells the plug-in which part to switch on.
+
+### Loading the plug-in in EuroScope
+
+1. Open EuroScope and press **OTHER SET**, then **Plug-ins...**
+2. Press **Load** and choose **LPFR-APP-Window.dll**.
+3. Click **LPFR APP Window** in the list at the top. Below it, move the displays where you want to see it (for example, **Ground Radar display**) from the list **Forbidden to draw on types** to the list **Allowed to draw on types**, with the **<<** button.
+4. Press **Close**. When you close EuroScope, accept saving the profile.
+
+> [!TIP]
+> You can have several parts loaded at the same time: they join by themselves and do not disturb each other. If you want all of them at once, use the project **Radar-Tools**, which has everything in one file.
+
+### Updating and removing
+
+**To update:** close EuroScope and install over it, or replace **LPFR-APP-Window.dll** with the new one. The positions of the windows are kept.
+
+**To remove:** in **OTHER SET** > **Plug-ins...**, select **LPFR APP Window**, press **Unload** and delete the file. EuroScope goes back to what it was: none of its files are changed.
+
+## The window
+
+### The APP window
+
+![The APP window](images/lpfr-app-window-numbered.png)
+
+| No. | What it is |
+|---|---|
+| **1** | **-** and **+** zoom. **X** closes. |
+| **2** | Label: click the callsign to open the menu. Drag to move it. |
+| **3** | Map: drag to move, mouse wheel to zoom. |
+| **4** | Pull to change the size. |
+
+### The menu of the flight
+
+| What you see | Meaning |
+|---|---|
+| **Assume / Refuse** | Assume, or refuse what is being handed to you. |
+| **Trans ...** | Transfer to the next unit. |
+| **Man Tfr** | Choose to whom you transfer. |
+| **Free** | Release the flight. |
+| **FPL** | Open the flight plan. |
+| **Stand** | Choose the stand. |
+
+## Step by step
+
+### Opening and closing
+
+1. Type `.LFRAPP` and press <kbd>Enter</kbd>. The window appears.
+2. Drag the title bar to where you want it.
+3. Next time it opens in the same place, open or closed as you left it.
+
+### Assuming an aircraft
+
+1. Click the callsign.
+2. Click **Assume**.
+
+### Changing the stand
+
+1. Click the stand, or **Stand** in the menu.
+2. Scroll the list with the mouse wheel. Occupied stands tell by whom.
+3. Click the one you want. **AUTO** goes back to the automatic choice.
+
+## Commands
+
+| Command | What it does |
+|---|---|
+| `.LFRAPP` | Opens or closes the window. |
+| `.LFRTIDY` | Arranges the windows of the ground radar. |
+
+## If something goes wrong
+
+| Problem | What to do |
+|---|---|
+| Nothing appears on the radar. | In **OTHER SET** > **Plug-ins...** check that the display you are using is in the list **Allowed to draw on types**. |
+| EuroScope says that it cannot load the plug-in. | Right-click the `.dll` file > **Properties** > tick **Unblock** > **OK**. Windows blocks files that come from the internet. |
+
+If none of this helps, open an **Issue** on the project page (https://github.com/pmlgdfp/LPFR-APP-Window/issues) with the EuroScope version, what you did and what appeared. A picture of the screen helps a lot.
+
+## Source code
+
+The code is in [`src`](src). All the tools come from the same code: the name of the DLL tells which part is switched on (the table is in `mod199.h`).
+
+To build it: Python 3 with `pip install ziglang`, the file `EuroScopePlugIn.h` (EuroScope plug-in development files) in the folder `src/inc`, and then
+
+```
+bash src/build.sh LPFR-APP-Window
+```
+
+## Licence
+
+GPL-3.0: [LICENSE](LICENSE). The work of other people is in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). For flight simulation only.
