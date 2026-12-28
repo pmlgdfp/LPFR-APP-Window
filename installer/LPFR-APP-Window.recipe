@@ -1,0 +1,6 @@
+block LPFR-APP-WINDOW
+only LPPC
+tail GRplugin.dll GRpluginSettingsLocal.txt
+[LPFR]
+Window_APP=1,0
+end
