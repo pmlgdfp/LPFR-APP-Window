@@ -2,13 +2,15 @@
 
 O mapa da aproximação de Faro no radar de solo.
 
-[English](README.md) · **Português** · [Descarregar](download) · [Manual em PDF](manual/LPFR-APP-Window-Manual-PT.pdf)
+[English](README.md) · **Português** · [Descarregar](https://github.com/pmlgdfp/LPFR-APP-Window/releases/latest) · [Manual em PDF](manual/LPFR-APP-Window-Manual-PT.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/LPFR-APP-Window/total?label=downloads)
 
 ![LPFR APP Window](images/lpfr-app-window.png)
 
 ## Instalar e usar, em resumo
 
-1. Descarrega [`LPFR-APP-Window-Quick.exe`](download/LPFR-APP-Window-Quick.exe?raw=true), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
+1. Descarrega [`LPFR-APP-Window-Quick.exe`](https://github.com/pmlgdfp/LPFR-APP-Window/releases/latest/download/LPFR-APP-Window-Quick.exe), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
 2. Abre o EuroScope: já está ligado.
 3. A janela aparece no radar. Escreve `.LFRAPP` e carrega em <kbd>Enter</kbd> para a fechar ou voltar a abrir.
 
@@ -33,14 +35,14 @@ A **janela APP** mostra, dentro do radar de solo, os aviões à volta de Faro.
 
 ### O que há para descarregar
 
-Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um** destes ficheiros:
+Está tudo na página do projeto, nos [Releases](https://github.com/pmlgdfp/LPFR-APP-Window/releases/latest). Escolhe **um** destes ficheiros:
 
 | Ficheiro | Para que serve |
 |---|---|
-| [`LPFR-APP-Window-Quick.exe`](download/LPFR-APP-Window-Quick.exe?raw=true) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
-| [`LPFR-APP-Window-Setup.exe`](download/LPFR-APP-Window-Setup.exe?raw=true) | Normal. Instalador em que escolhes a pasta. |
-| [`LPFR-APP-Window.zip`](download/LPFR-APP-Window.zip?raw=true) | O plugin, este manual e as licenças, para copiar à mão. |
-| [`LPFR-APP-Window.dll`](download/LPFR-APP-Window.dll?raw=true) | Só o plugin. |
+| [`LPFR-APP-Window-Quick.exe`](https://github.com/pmlgdfp/LPFR-APP-Window/releases/latest/download/LPFR-APP-Window-Quick.exe) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
+| [`LPFR-APP-Window-Setup.exe`](https://github.com/pmlgdfp/LPFR-APP-Window/releases/latest/download/LPFR-APP-Window-Setup.exe) | Normal. Instalador em que escolhes a pasta. |
+| [`LPFR-APP-Window.zip`](https://github.com/pmlgdfp/LPFR-APP-Window/releases/latest/download/LPFR-APP-Window.zip) | O plugin, este manual e as licenças, para copiar à mão. |
+| [`LPFR-APP-Window.dll`](https://github.com/pmlgdfp/LPFR-APP-Window/releases/latest/download/LPFR-APP-Window.dll) | Só o plugin. |
 
 ### Rápido
 
